@@ -7,7 +7,7 @@ export const RATING = {
   Red: { box: "bg-danger-soft border-danger", dot: "bg-danger", title: "Red flags", text: "This chat shows strong signs of manipulation. Consider stepping back and talking to someone you trust." },
 } as const;
 
-export function ChatChecker({ onResult, saveNote }: { onResult?: (text: string, r: Result) => void; saveNote?: string }) {
+export function ChatChecker({ onResult, saveNote }: { onResult?: (text: string, r: Result) => void; saveNote?: string | undefined }) {
   const [text, setText] = useState("");
   const [result, setResult] = useState<Result | null>(null);
 
